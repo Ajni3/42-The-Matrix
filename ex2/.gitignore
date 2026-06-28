@@ -1,0 +1,17 @@
+# Environment Variables (SECRETS!)
+.env
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS Generated Files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "matrix-loading"
+version = "0.1.0"
+description = "Matrix dependency management project"
+authors = ["ashima <ajni.shima@learner.42.tech>"]
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.14"
+pandas = "^3.0.3"
+numpy = "^2.5.0"
+matplotlib = "^3.11.0"
+requests = "^2.34.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[virtualenvs]
+in-project = true
